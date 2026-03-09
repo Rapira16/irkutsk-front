@@ -1,0 +1,33 @@
+.footer {
+    background-color: #1a3a5c;
+    color: #a8c4e0;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.city {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.region {
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.copy {
+    font-size: 0.78rem;
+    color: #5a8ab0;
+    margin: 8px 0 0;
+}

@@ -1,0 +1,85 @@
+.section {
+    padding: 50px 0;
+    background-color: #f7f9fc;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin: 0 0 20px;
+    border-bottom: 3px solid #1a3a5c;
+    padding-bottom: 10px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.controlLabel {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.sortBtn {
+    padding: 6px 14px;
+    border: 1px solid #1a3a5c;
+    background: none;
+    color: #1a3a5c;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.sortBtn:hover,
+.sortBtn.active {
+    background-color: #1a3a5c;
+    color: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #dce8f5;
+    border-radius: 6px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cardTitle {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin: 0;
+}
+
+.cardDescription {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+    flex: 1;
+}
+
+.cardAddress {
+    font-size: 0.82rem;
+    color: #888;
+}

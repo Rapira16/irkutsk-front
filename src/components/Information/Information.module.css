@@ -1,0 +1,94 @@
+.section {
+    padding: 50px 0;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin: 0 0 16px;
+    border-bottom: 3px solid #1a3a5c;
+    padding-bottom: 10px;
+}
+
+.description {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #444;
+    margin: 0 0 30px;
+}
+
+.stats {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.statCard {
+    flex: 1;
+    min-width: 140px;
+    background-color: #f0f6ff;
+    border-left: 4px solid #1a3a5c;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.statValue {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1a3a5c;
+}
+
+.statLabel {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.toggleButton {
+    background: none;
+    border: 2px solid #1a3a5c;
+    color: #1a3a5c;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.toggleButton:hover {
+    background-color: #1a3a5c;
+    color: #fff;
+}
+
+.achievements {
+    margin-top: 16px;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.achievementItem {
+    padding: 10px 14px;
+    background-color: #f0f6ff;
+    color: #333;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.achievementItem::before {
+    content: '✓ ';
+    color: #1a3a5c;
+    font-weight: 700;
+}

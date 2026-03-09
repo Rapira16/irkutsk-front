@@ -1,0 +1,42 @@
+.header {
+    background-color: #1a3a5c;
+    color: #ffffff;
+    padding: 60px 0 40px;
+    text-align: center;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0 0 8px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #a8c4e0;
+    margin: 0 0 20px;
+}
+
+.meta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.metaItem {
+    font-size: 0.95rem;
+    color: #cde0f5;
+}
+
+.metaDivider {
+    color: #5a8ab0;
+}

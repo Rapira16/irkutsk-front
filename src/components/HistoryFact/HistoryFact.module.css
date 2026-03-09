@@ -1,0 +1,97 @@
+.section {
+    padding: 50px 0;
+    background-color: #f7f9fc;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin: 0 0 30px;
+    border-bottom: 3px solid #1a3a5c;
+    padding-bottom: 10px;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding-left: 16px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 60px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #cde0f5;
+}
+
+.item {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    padding: 20px 0;
+    border-bottom: 1px solid #e8f0f8;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.year {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    background-color: #1a3a5c;
+    padding: 6px 10px;
+    border-radius: 4px;
+    min-width: 52px;
+    text-align: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.content {
+    flex: 1;
+}
+
+.factTitle {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin: 0 0 6px;
+}
+
+.factDescription {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+}
+
+.toggleButton {
+    margin-top: 24px;
+    background: none;
+    border: 2px solid #1a3a5c;
+    color: #1a3a5c;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.toggleButton:hover {
+    background-color: #1a3a5c;
+    color: #fff;
+}
